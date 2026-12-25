@@ -20,5 +20,5 @@
     "prettier": "3.6.2"
   },
   "description": "面向活动照片临时分享的轻量照片库：多版本照片、浏览器本地自拍检索、IPv6 HTTPS 与共享带宽。",
-  "license": "MIT"
+  "license": "SEE LICENSE IN LICENSE"
 }
