@@ -46,6 +46,7 @@ def stage(site, release, token):
         "catalog.js",
         "icon.svg",
         "robots.txt",
+        "LICENSE.txt",
         "packages.html",
         "packages.js",
         "packages-data.js",

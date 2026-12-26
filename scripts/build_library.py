@@ -121,6 +121,7 @@ def build(source, exports, generated, output, center=False, workers=4):
                 target = output / path.relative_to(ROOT / "web")
                 target.parent.mkdir(parents=True, exist_ok=True)
                 atomic_bytes(target, path.read_bytes())
+        atomic_bytes(output / "LICENSE.txt", (ROOT / "LICENSE").read_bytes())
         vendor = output / "vendor"
         vendor.mkdir(exist_ok=True)
         npm = ROOT / "node_modules" / "@vladmandic" / "human"

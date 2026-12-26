@@ -119,6 +119,6 @@ npm run format:check
 
 原创代码采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE)。该许可允许未被排除的用户商用、修改和分发，排除 Anthropic 及第 2 条定义的其他主体。再分发时须保留许可声明和排除条款。
 
-第三方库与模型遵循各自许可，见 [第三方说明](THIRD_PARTY.md)。`package.json` 中保留 `private: true` 仅用于防止误发 npm 包，不影响在 GitHub 上公开源码。
+构建输出包含 `LICENSE.txt`，分发站点时请保留该文件和新版照片库 `vendor/` 下的许可与来源说明。第三方库与模型遵循各自许可，见 [第三方说明](THIRD_PARTY.md)。`package.json` 中保留 `private: true` 仅用于防止误发 npm 包，不影响在 GitHub 上公开源码。
 
 这是面向受邀活动参与者的临时分享工具：公开访问者能够提交重调申请，也能在二次确认后下架照片，不适合直接当作不受信任人群使用的开放图库。照片所有者需自行确定分享范围；人脸检索只提供相似候选，不提供身份确认。

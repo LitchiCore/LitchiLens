@@ -132,7 +132,7 @@ server {{
         add_header Retry-After 5 always;
         return 429 '{{"error":"当前下载或操作较多，请稍后重试；照片浏览仍可使用"}}';
     }}
-    location ~ ^/{token}/(index\\.html|app\\.js|catalog\\.js|style\\.css|library\\.css|sponsor\\.css|find-face\\.js|face-config\\.js|icon\\.svg|sponsor\\.png)$ {{
+    location ~ ^/{token}/(LICENSE\\.txt|index\\.html|app\\.js|catalog\\.js|style\\.css|library\\.css|sponsor\\.css|find-face\\.js|face-config\\.js|icon\\.svg|sponsor\\.png)$ {{
         alias /srv/litchilens/library-current/$1;
         limit_except GET {{ deny all; }}
         expires -1;

@@ -197,6 +197,7 @@ def build_locked(args, source, output):
             print(f"已处理 {number}/{len(images)} 张 JPG", flush=True)
     for name in WEB_FILES:
         atomic_bytes(output / name, (ROOT / "web" / name).read_bytes())
+    atomic_bytes(output / "LICENSE.txt", (ROOT / "LICENSE").read_bytes())
     atomic_bytes(output / "robots.txt", b"User-agent: *\nDisallow: /\n")
     catalog = {
         "version": 1,

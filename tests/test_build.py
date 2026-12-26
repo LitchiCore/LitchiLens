@@ -38,6 +38,7 @@ class AlbumTest(unittest.TestCase):
             result = subprocess.run(command, capture_output=True, text=True)
             self.assertEqual(result.returncode, 0, result.stderr)
             catalog = json.loads((output / "catalog.json").read_text(encoding="utf8"))
+            self.assertEqual((output / "LICENSE.txt").read_bytes(), (ROOT / "LICENSE").read_bytes())
             photo = catalog["photos"][0]
             self.assertEqual(photo["date"], "2026-08-26")
             self.assertEqual((output / photo["jpg"]["url"]).read_bytes(), jpg.read_bytes())

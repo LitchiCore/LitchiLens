@@ -53,9 +53,12 @@ def verify(site):
         "sponsor.css",
         "find-face.js",
         "face-config.js",
+        "LICENSE.txt",
+        "vendor/HUMAN-LICENSE.txt",
+        "vendor/THIRD-PARTY.md",
         "vendor/human.esm.js",
     ):
-        if not (site / name).is_file():
+        if not (site / name).is_file() or not (site / name).stat().st_size:
             raise ValueError(f"缺少网站文件：{name}")
     if (
         'data-support="on"' in (site / "index.html").read_text(encoding="utf-8")
